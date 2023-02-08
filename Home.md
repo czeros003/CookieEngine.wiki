@@ -1,1 +1,1 @@
-# Welcome to the CookieEngine wiki!
+Welcome to the Cookie Engine 🍪 wiki! Feel free to edit and contribute!
